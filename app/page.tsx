@@ -4,7 +4,7 @@ export default function Home() {
       <header className="site-header">
         <div className="container header-inner">
           <a className="brand" href="#"><span className="brand-mark" /><span><span className="brand-name">Mason LIN</span><span className="brand-sub mono" style={{display:"block"}}>林榆展 / ARCH·DEV</span></span></a>
-          <nav className="nav mono"><a className="active" href="#about">01. Profile</a><a href="#focus">02. Focus</a><a href="#works">03. Works ↗</a><a href="#writing">04. Writing ↗</a><a href="#contact">05. Contact</a></nav>
+          <nav className="nav mono"><a className="active" href="#about">01. Profile</a><a href="#focus">02. Focus</a><a href="#works">03. WORKS ↗</a><a href="#writing">04. SIGNALS ↗</a><a href="#contact">05. Contact</a></nav>
           <div className="header-actions"><a className="contact-button mono" href="#contact">聯絡我 ↗</a></div>
         </div>
       </header>
@@ -58,7 +58,7 @@ export default function Home() {
         </section>
         <section className="section" id="contact"><div className="contact-row"><div><div className="kicker mono">[ 05 / Contact ]</div><h2>讓我們討論下一個<br />值得解決的問題。</h2></div><a className="button primary mono" href="mailto:hello@example.com">發送訊息 ↗</a></div></section>
       </main>
-      <footer className="footer"><div className="container footer-inner"><span>© 2026 Edward Lin · All rights reserved</span><span className="mono">GitHub · LinkedIn · Email</span></div></footer>
+      <footer className="footer"><div className="container footer-inner"><span>© 2026 Mason Lin · All rights reserved</span><span className="mono">GitHub · LinkedIn · Email</span></div></footer>
     </>
   );
 }
